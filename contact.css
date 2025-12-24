@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Header */
+.contact-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.logo-circle {
+    width: 40px;
+    height: 40px;
+    background-color: #fff;
+    border-radius: 50%;
+}
+
+.separator {
+    width: 1px;
+    background-color: #555;
+    height: 40px;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+
+/* Main */
+.contact-main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 50px 20px;
+}
+
+/* Partie gauche texte */
+.contact-left {
+    max-width: 400px;
+}
+
+.contact-left h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.contact-left p a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+/* Partie droite formulaire */
+.contact-right {
+    background-color: #111; /* rectangle gris foncé */
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.contact-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: 'Helvetica', sans-serif; /* typo différente */
+}
+
+/* Formulaire en 2 colonnes */
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group input,
+.form-group select,
+.contact-right textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #222;
+    color: #fff;
+    font-family: 'Helvetica', sans-serif;
+}
+
+.contact-right textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Bouton */
+.contact-right button {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-right button:hover {
+    background-color: #FFD700;
+}
+
+/* Checkbox et lien */
+.checkbox input {
+    margin-right: 10px;
+}
+
+.checkbox a {
+    color: #fff; /* blanc */
+    text-decoration: underline; /* souligné */
+}
+
+@media (max-width: 768px) {
+    .contact-main {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+}
+
+.contact-right button,
+.form-group input,
+.form-group select,
+.contact-right textarea {
+    background-color: transparent; /* fond transparent */
+    border: none;
+    border-bottom: 1px solid #555; /* ligne sous le champ */
+    border-radius: 0; /* plus de coins arrondis */
+    padding: 8px 0; /* padding vertical uniquement */
+    color: #fff;
+    font-size: 16px;
+    width: 100%;
+}
+
+
+.contact-right button:hover {
+    transform: scale(1.05);
+}
+
+.form-group input::placeholder,
+.form-group select::placeholder,
+.contact-right textarea::placeholder {
+    color: #888; /* placeholder discret */
+}
+
+/* Focus state pour mieux visualiser */
+.form-group input:focus,
+.form-group select:focus,
+.contact-right textarea:focus {
+    outline: none;
+    border-bottom: 2px solid #FFD700; /* ligne dorée au focus */
+}
+
+/* Ajustement du textarea pour que ce soit minimaliste */
+.contact-right textarea {
+    min-height: 80px; /* plus petit que le rectangle précédent */
+    resize: vertical; /* permet juste de redimensionner verticalement */
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<header class="contact-header">
+    <div class="logo-circle"></div>
+    <div class="separator"></div>
+    <nav class="navbar">
+        <a href="index.html">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#services">Services</a>
+    </nav>
+</header>
+
+<main class="contact-main">
+    <div class="contact-left">
+        <h1>Lancer un projet avec nous</h1>
+        <p>Vous préférez discuter directement ? <a href="#form">Réservez un appel →</a></p>
+    </div>
+
+    <div class="contact-right" id="form">
+        <form>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Nom complet</label>
+                    <input type="text" placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label>Adresse e-mail</label>
+                    <input type="email" placeholder="john@exemple.com">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Entreprise</label>
+                    <input type="text" placeholder="Nom de l’entreprise">
+                </div>
+                <div class="form-group">
+                    <label>Lien du site web</label>
+                    <input type="url" placeholder="votresite.com">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Services</label>
+                    <select>
+                        <option>Sélectionner</option>*
+                        <option>Site vitrine</option>
+                        <option>Refonte Site</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Budget</label>
+                    <select>
+                        <option>Sélectionner</option>
+                        <option>Moins de 100€</option>
+                        <option>100€ - 300€</option>
+                        <option>400€+</option>
+                    </select>
+                </div>
+            </div>
+
+            <label>Message</label>
+            <textarea placeholder="Parlez-nous de votre projet..."></textarea>
+
+            <label class="checkbox">
+                <input type="checkbox"> J’accepte les <a href="#">Conditions Générales et la Politique de Confidentialité</a>
+            </label>
+
+            <button type="submit">Envoyer le message</button>
+        </form>
+    </div>
+</main>
+
+</body>
+</html>

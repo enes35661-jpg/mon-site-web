@@ -1,0 +1,139 @@
+/* Reset basique */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Grand volet en haut */
+.hero {
+    height: 100vh; /* prend toute la hauteur de l'écran */
+    background-color: #FFD700; /* jaune vif */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Contenu du volet */
+.hero-content {
+    background-color: #be950e;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 700px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+    transition: 
+        transform 0.5s ease,
+        opacity 0.5s ease;
+}
+
+/* État caché */
+.hero-content.hidden {
+    transform: translateY(-100px);
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Titres */
+.hero h1 {
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #f0f0f0;
+    margin-bottom: 30px;
+}
+
+/* Bouton */
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #FFD700;
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #333;
+}
+
+/* Barre de navigation */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #be950e; /* couleur différente du jaune */
+}
+
+/* Logo */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #FFD700; /* jaune sur fond noir */
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #FFD700;
+    font-size: 1.3rem; /* augmente la taille du texte */
+    padding: 15px 0;   /* améliore la lisibilité */
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Bouton "Nous contacter" dans la navbar */
+.nav-btn {
+    padding: 10px 20px;
+    background-color: #FFD700;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: #ffcc00;
+    transform: translateY(-2px);
+}
+
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000;
+}
+
+/* Liens */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
